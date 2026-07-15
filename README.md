@@ -4,7 +4,7 @@ This is the analysis code for a project comparing how different molecular dynami
 
 ## Thinking about force field we pick
 
-A folded protein has one main shape, so most force fields describe it reasonably well no matter which one you choose. A disordered protein like AICD has no single shape at all, it has a whole population of shapes, and different force fields disagree quite a lot about what that population actually looks like. Some force fields squeeze the chain into something too compact. Others stretch it out too much. Some invent helix structure that probably is not really there. Since the biology of AICD depends on whether the YENPTY motif is exposed, picking the wrong force field can quietly change the scientific conclusion.
+A folded protein has one main shape, so most force fields describe it reasonably well no matter which one you choose. A disordered protein like AICD has no single shape at all, it has a whole population of shapes, and different force fields disagree quite a lot about what that population actually looks like. Some force fields squeeze the chain into something too compact. Others stretch it out too much. Some invent helix structure that probably is not really there.
 
 This repository answers three questions for each force field, then compares the answers:
 
