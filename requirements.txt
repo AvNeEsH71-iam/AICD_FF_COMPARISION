@@ -1,0 +1,20 @@
+# Consolidated dependencies across the whole AICD_MultiFF_Analysis repo.
+# Not every script needs every package -- see each folder's README.md for
+# the exact subset it uses. Install everything here for a "just works"
+# environment, or cherry-pick per folder.
+
+numpy
+scipy
+pandas
+matplotlib
+scikit-learn
+MDAnalysis
+networkx
+tqdm
+statsmodels   # optional: ADF/KPSS stationarity tests in 06_hbond_analysis
+umap-learn    # optional: UMAP dimensionality reduction in 08_saxs_analysis Tier 3
+
+# Optional, only needed to build or preview the documentation website
+mkdocs
+mkdocs-material
+pymdown-extensions
