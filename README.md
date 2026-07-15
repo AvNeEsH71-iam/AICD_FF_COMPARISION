@@ -65,28 +65,3 @@ Nothing in this reorganisation rewrote any analysis logic. Scripts still contain
 ## A note on new scripts
 
 Any brand new script added to this repository, meaning one that was not part of the original collected scripts, asks the person running it for the input file location interactively instead of hard coding a path. This makes it easier to reuse a new script on a different force field's data without editing the source code first.
-
-## The documentation website
-
-Every README in this repository, including this one, doubles as a page on a proper documentation website, built with MkDocs and the Material theme. It gives you a searchable sidebar, working equation rendering, and dark mode, instead of GitHub's plain markdown viewer.
-
-To preview it on your own machine:
-
-```bash
-pip install mkdocs mkdocs-material pymdown-extensions
-mkdocs serve
-```
-
-then open `http://127.0.0.1:8000` in a browser.
-
-To publish it for free on GitHub Pages, once this repository is pushed to GitHub:
-
-```bash
-mkdocs gh-deploy
-```
-
-That single command builds the site and pushes it to a `gh-pages` branch, and GitHub will serve it at `https://YOUR_USERNAME.github.io/AICD_MultiFF_Analysis/` within a minute or two. Remember to update the `repo_url` line near the top of `mkdocs.yml` with your actual GitHub username first.
-
-## The interactive explorer
-
-Alongside the documentation website, `interactive_explorer/` holds a single page dashboard for comparing all three force fields live, everything except small angle X ray scattering. Pick an observable, tick which force fields you want, and the plot updates instantly, no reloading a folder of PNG files needed. It ships with clearly labeled placeholder data so you can see it working right away, see that folder's own README for how to feed it your real results.
