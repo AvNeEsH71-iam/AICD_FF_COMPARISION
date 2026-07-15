@@ -2,10 +2,6 @@
 
 This is the analysis code for a project comparing how different molecular dynamics force fields describe a small piece of a protein called AICD, the intracellular domain of the amyloid precursor protein. AICD is 35 amino acids long and it does not fold into a fixed shape. It belongs to a class of proteins called intrinsically disordered proteins, meaning it constantly wiggles between many different shapes instead of sitting in one stable structure.
 
-Inside this 35 residue chain sits a short stretch called the YENPTY motif. Other proteins involved in Alzheimer's disease signalling grab onto this motif, so knowing whether it is exposed or buried really matters biologically.
-
-This project was done together with the Division of Computational Chemistry at Lund University, working with Professor Marie Skepö and Dr Nabanita Mandal. Simulations were run for three force fields, Amber99SB ILDN, Amber99SB DISP, and CHARMM36m, each with several microseconds of sampling. This repository holds every script used to turn those raw simulation trajectories into the plots, tables, and numbers used in the manuscript.
-
 ## Why we even care which force field we pick
 
 A folded protein has one main shape, so most force fields describe it reasonably well no matter which one you choose. A disordered protein like AICD has no single shape at all, it has a whole population of shapes, and different force fields disagree quite a lot about what that population actually looks like. Some force fields squeeze the chain into something too compact. Others stretch it out too much. Some invent helix structure that probably is not really there. Since the biology of AICD depends on whether the YENPTY motif is exposed, picking the wrong force field can quietly change the scientific conclusion.
