@@ -2,7 +2,7 @@
 
 The full description of a protein's shape at any moment needs hundreds of numbers, one for every atom coordinate. That is far too many to look at directly. Principal component analysis, often called PCA, finds the handful of directions of motion that actually matter and reduces everything down to just two or three numbers per frame. Once you have that, you can turn the sampled density along those directions into an effective free energy map, which is the standard way to describe which large scale motions a simulation actually explored.
 
-## The physics behind it
+## The concept behind it
 
 **Principal component analysis.** Build the covariance matrix of how every atom moves around its average position.
 
