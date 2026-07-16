@@ -6,7 +6,7 @@ A quick update on how this folder is organised. Three scripts, the R_g and R_ee 
 
 Two other scripts, the stacked conformational ensemble plot and the structure versus size plot, genuinely differ between force fields, sometimes because one version is an earlier draft and one is a more polished rewrite, so those were left exactly as they were, one copy per force field, nothing merged and nothing removed.
 
-## The physics behind it
+## Concepts
 
 **Size histograms.** Publication styled R_g and R_ee histograms, the same underlying definitions as in `01_structural_ensemble/`.
 
