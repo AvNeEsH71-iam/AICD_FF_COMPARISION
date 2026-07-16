@@ -2,7 +2,7 @@
 
 This is the experimental reality check for the whole project. Small angle X ray scattering, usually shortened to SAXS, measures the average shape of a protein in solution directly, with no need to crystallise it first, which makes it exactly the right kind of measurement to validate a disordered protein ensemble against. This folder computes scattering profiles from each force field's simulated ensemble, using structure factor calculations already run on individual frames, and analyses, decomposes, and validates them in a lot of depth.
 
-## The physics behind it
+## Working Principle
 
 **Scattering intensity.** SAXS measures scattered X ray intensity as a function of momentum transfer q, which depends on the scattering angle and the X ray wavelength. For a solution of randomly oriented, identical particles, the intensity is the orientation averaged Fourier transform of how scattering density is arranged inside the particle. CRYSOL computes this for a given atomic structure, and running it across every frame of a simulation gives an ensemble of intensity curves that this repository then averages and analyses.
 
