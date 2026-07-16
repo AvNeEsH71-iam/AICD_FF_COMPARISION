@@ -2,7 +2,7 @@
 
 The most basic thing you can ask about a disordered protein is simply how big it is, and how that size changes as the chain wiggles around. These two scripts answer that for each force field and put the answers side by side.
 
-## The physics behind it
+## The BioPhysics behind it
 
 **Radius of gyration.** For a set of atoms with mass and position, the radius of gyration measures how spread out the mass is around the centre of the chain.
 
