@@ -2,7 +2,7 @@
 
 Two scripts here go beyond a static snapshot of the ensemble. One asks whether distant parts of the chain move together in a correlated way. The other asks the single most biologically important question of the whole project, is the YENPTY motif actually exposed to the surrounding water, where other proteins could grab onto it.
 
-## The physics behind it
+## The Chemistry behind it
 
 **Dynamic cross correlation.** For every alpha carbon i, take how far it wanders from its own average position at each moment, and compare that to how residue j wanders at the same moment.
 
