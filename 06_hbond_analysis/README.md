@@ -2,7 +2,7 @@
 
 Internal hydrogen bonds are the actual mechanism behind why some force fields squeeze the chain too tightly. A force field with a spuriously strong hydrogen bonding preference will show both a higher hydrogen bond count and a smaller radius of gyration at the same time. These two scripts measure that count and then subject it to one of the most careful statistical checks in the whole repository, because a claim like "this force field makes twenty percent more hydrogen bonds" is only meaningful if both distributions are actually properly sampled.
 
-## The physics behind it
+## The chemistry behind it
 
 **Counting hydrogen bonds.** A hydrogen bond is usually defined geometrically, the distance between the donor and acceptor heavy atoms has to be below roughly 3.5 Angstroms, and the angle between them has to be close to straight, above roughly 150 degrees. `gmx hbond` checks this every frame and reports the count over time.
 
