@@ -2,7 +2,7 @@
 
 While the previous folder asks how big the chain is overall, this folder asks a sharper question, which specific residues are actually touching each other, and which residues act as hubs that connect many others. This is often where the biggest differences between force fields show up, since one spurious salt bridge or backbone contact can pull the whole chain into a shape it should not really have.
 
-## The physics behind it
+## The modelling behind it
 
 **Contact occupancy.** For two residues, we take their alpha carbon positions and check, at every simulation frame, whether the distance between them is smaller than a cutoff, usually 8 Angstroms. The occupancy is simply how often that contact is "on" across the whole simulation.
 
