@@ -2,7 +2,7 @@
 
 This is where the three force fields disagree the most. Depending on which one you pick, AICD can look like it has a lot of helix, almost no helix at all, or a strong preference for a looser structure called polyproline II. These scripts compute, plot, and compare that behaviour.
 
-## The physics behind it
+## The concept behind it
 
 **DSSP.** DSSP is an algorithm that looks at the hydrogen bonding pattern and backbone geometry of each residue, frame by frame, and assigns it a letter code describing what kind of local structure it is in.
 
