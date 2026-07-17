@@ -52,7 +52,7 @@ Most scripts do not read raw trajectories directly. They read the plain text fil
 
 ## Plot style used across the whole repository
 
-Every plotting script in this repository follows one consistent style so that all figures look like they belong together. Axis labels are always size 15. Legends, small in plot annotations, and frame count notes are always size 9. Residue name labels around circular network diagrams are size 15 so they stay readable. If you add a new plotting script, please follow the same convention.
+Every plotting script in this repository follow one consistent style so that all figures look like they belong together. Axis labels are always size 15. Legends, small in plot annotations, and frame count notes are always size 9. Residue name labels around circular network diagrams are size 15 so they stay readable. If you add a new plotting script, please follow the same convention.
 
 ## How to actually run this
 
